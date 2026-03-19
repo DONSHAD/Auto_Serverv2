@@ -1,0 +1,44 @@
+[11:41:56] service mysql start
+[11:41:56] 'service' is not recognized as an internal or external command,
+operable program or batch file.
+
+[11:41:58] service mysql status
+[11:41:58] 'service' is not recognized as an internal or external command,
+operable program or batch file.
+
+[11:41:59] service mysql stop
+[11:41:59] 'service' is not recognized as an internal or external command,
+operable program or batch file.
+
+[11:42:00] service mysql restart
+[11:42:00] 'service' is not recognized as an internal or external command,
+operable program or batch file.
+
+[11:42:02] service mysql status
+[11:42:02] 'service' is not recognized as an internal or external command,
+operable program or batch file.
+
+[11:42:04] AUTOEXECUTE INICIADO
+[11:42:04] Modo: DRY-RUN
+[11:42:04] Passo 1 - Desbloquear PGM
+[11:42:05] Passo 2 - MySQL Service
+[11:42:05] service mysql stop
+[11:42:05] [DRY-RUN] service mysql stop
+[11:42:05] service mysql start
+[11:42:05] [DRY-RUN] service mysql start
+[11:42:05] service mysql status
+[11:42:05] [DRY-RUN] service mysql status
+[11:42:05] Passo 3 - MySQL Schemas
+[11:42:05] Acessando ai-server
+[11:42:05] [DRY-RUN] mysql -u ai-server -p6yhnmko0 -e "USE `ai-server`; SHOW TABLES;"
+[11:42:05] Acessando dashboard
+[11:42:05] [DRY-RUN] mysql -u dashboard -p1qase4 -e "USE `dashboard`; SHOW TABLES;"
+[11:42:05] Acessando dcdash
+[11:42:05] [DRY-RUN] mysql -u dcdash -p2wsdr5 -e "USE `dcdash`; SHOW TABLES;"
+[11:42:05] Acessando ddr5
+[11:42:05] [DRY-RUN] mysql -u ddr5 -padataddr5@ -e "USE `ddr5`; SHOW TABLES;"
+[11:42:05] Acessando spare_parts
+[11:42:05] [DRY-RUN] mysql -u spare_parts -p6Yhnmko) -e "USE `spare_parts`; SHOW TABLES;"
+[11:42:05] Passo 4 - PROFTPD
+[11:42:05] [DRY-RUN] service proftpd restart
+[11:42:05] AUTOEXECUTE FINALIZADO

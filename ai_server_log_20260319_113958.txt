@@ -1,0 +1,58 @@
+[11:40:10] AUTOEXECUTE INICIADO
+[11:40:10] Modo: DRY-RUN
+[11:40:10] Passo 1 - Desbloquear PGM
+[11:40:12] Passo 2 - MySQL Service
+[11:40:12] service mysql stop
+[11:40:12] [DRY-RUN] service mysql stop
+[11:40:12] service mysql start
+[11:40:12] [DRY-RUN] service mysql start
+[11:40:12] service mysql status
+[11:40:12] [DRY-RUN] service mysql status
+[11:40:12] Passo 3 - MySQL Schemas
+[11:40:12] Acessando ai-server
+[11:40:12] [DRY-RUN] mysql -u ai-server -p6yhnmko0 -e "USE `ai-server`; SHOW TABLES;"
+[11:40:12] Acessando dashboard
+[11:40:12] [DRY-RUN] mysql -u dashboard -p1qase4 -e "USE `dashboard`; SHOW TABLES;"
+[11:40:12] Acessando dcdash
+[11:40:12] [DRY-RUN] mysql -u dcdash -p2wsdr5 -e "USE `dcdash`; SHOW TABLES;"
+[11:40:12] Acessando ddr5
+[11:40:12] [DRY-RUN] mysql -u ddr5 -padataddr5@ -e "USE `ddr5`; SHOW TABLES;"
+[11:40:12] Acessando spare_parts
+[11:40:12] [DRY-RUN] mysql -u spare_parts -p6Yhnmko) -e "USE `spare_parts`; SHOW TABLES;"
+[11:40:12] Passo 4 - PROFTPD
+[11:40:12] [DRY-RUN] service proftpd restart
+[11:40:12] AUTOEXECUTE FINALIZADO
+[11:40:19] AUTOEXECUTE INICIADO
+[11:40:19] Modo: DRY-RUN
+[11:40:19] Passo 1 - Desbloquear PGM
+[11:40:29] Passo 2 - MySQL Service
+[11:40:29] service mysql stop
+[11:40:29] [DRY-RUN] service mysql stop
+[11:40:29] service mysql start
+[11:40:29] [DRY-RUN] service mysql start
+[11:40:29] service mysql status
+[11:40:29] [DRY-RUN] service mysql status
+[11:40:29] Passo 3 - MySQL Schemas
+[11:40:29] Acessando ai-server
+[11:40:29] [DRY-RUN] mysql -u ai-server -p6yhnmko0 -e "USE `ai-server`; SHOW TABLES;"
+[11:40:29] Acessando dashboard
+[11:40:29] [DRY-RUN] mysql -u dashboard -p1qase4 -e "USE `dashboard`; SHOW TABLES;"
+[11:40:29] Acessando dcdash
+[11:40:29] [DRY-RUN] mysql -u dcdash -p2wsdr5 -e "USE `dcdash`; SHOW TABLES;"
+[11:40:29] Acessando ddr5
+[11:40:29] [DRY-RUN] mysql -u ddr5 -padataddr5@ -e "USE `ddr5`; SHOW TABLES;"
+[11:40:29] Acessando spare_parts
+[11:40:29] [DRY-RUN] mysql -u spare_parts -p6Yhnmko) -e "USE `spare_parts`; SHOW TABLES;"
+[11:40:29] Passo 4 - PROFTPD
+[11:40:29] [DRY-RUN] service proftpd restart
+[11:40:29] AUTOEXECUTE FINALIZADO
+[11:40:45] service mysql status
+[11:40:45] [DRY-RUN] service mysql status
+[11:40:47] service mysql start
+[11:40:47] [DRY-RUN] service mysql start
+[11:40:50] service mysql stop
+[11:40:50] [DRY-RUN] service mysql stop
+[11:40:50] service mysql restart
+[11:40:50] [DRY-RUN] service mysql restart
+[11:40:51] service mysql status
+[11:40:51] [DRY-RUN] service mysql status

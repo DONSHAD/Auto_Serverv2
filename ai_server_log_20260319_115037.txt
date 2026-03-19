@@ -1,0 +1,24 @@
+[11:50:40] AUTOEXECUTE INICIADO
+[11:50:40] Modo: DRY-RUN
+[11:50:40] Passo 1 - Desbloquear PGM
+[11:50:42] Passo 2 - MySQL Service
+[11:50:42] service mysql stop
+[11:50:42] [DRY-RUN] service mysql stop
+[11:50:42] service mysql start
+[11:50:42] [DRY-RUN] service mysql start
+[11:50:42] service mysql status
+[11:50:42] [DRY-RUN] service mysql status
+[11:50:42] Passo 3 - MySQL Schemas
+[11:50:42] Acessando ai-server
+[11:50:42] [DRY-RUN] mysql -u ai-server -p6yhnmko0 -e "USE `ai-server`; SHOW TABLES;"
+[11:50:42] Acessando dashboard
+[11:50:42] [DRY-RUN] mysql -u dashboard -p1qase4 -e "USE `dashboard`; SHOW TABLES;"
+[11:50:42] Acessando dcdash
+[11:50:42] [DRY-RUN] mysql -u dcdash -p2wsdr5 -e "USE `dcdash`; SHOW TABLES;"
+[11:50:42] Acessando ddr5
+[11:50:42] [DRY-RUN] mysql -u ddr5 -padataddr5@ -e "USE `ddr5`; SHOW TABLES;"
+[11:50:42] Acessando spare_parts
+[11:50:42] [DRY-RUN] mysql -u spare_parts -p6Yhnmko) -e "USE `spare_parts`; SHOW TABLES;"
+[11:50:42] Passo 4 - PROFTPD
+[11:50:42] [DRY-RUN] service proftpd restart
+[11:50:42] AUTOEXECUTE FINALIZADO

@@ -1,0 +1,31 @@
+2026-03-19 11:46:51.332 | INFO     | __main__:log:38 - AUTOEXECUTE INICIADO
+2026-03-19 11:46:51.333 | INFO     | __main__:log:38 - Passo 1 - PGM
+2026-03-19 11:46:53.245 | INFO     | __main__:log:38 - Passo 2 - MySQL Service
+2026-03-19 11:46:53.246 | INFO     | __main__:log:38 - MySQL: stop
+2026-03-19 11:46:53.251 | INFO     | __main__:log:38 - [WinError 2] The system cannot find the file specified
+2026-03-19 11:46:53.253 | INFO     | __main__:log:38 - MySQL: start
+2026-03-19 11:46:53.255 | INFO     | __main__:log:38 - [WinError 2] The system cannot find the file specified
+2026-03-19 11:46:53.256 | INFO     | __main__:log:38 - MySQL: status
+2026-03-19 11:46:53.260 | INFO     | __main__:log:38 - [WinError 2] The system cannot find the file specified
+2026-03-19 11:46:53.261 | INFO     | __main__:log:38 - Passo 3 - Schemas
+2026-03-19 11:46:53.262 | INFO     | __main__:log:38 - Acessando ai-server
+2026-03-19 11:46:57.340 | INFO     | __main__:log:38 - ai-server: ERRO → 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (10061)
+2026-03-19 11:47:10.331 | INFO     | __main__:log:38 - MySQL: restart
+2026-03-19 11:47:10.333 | INFO     | __main__:log:38 - [WinError 2] The system cannot find the file specified
+2026-03-19 11:47:11.517 | INFO     | __main__:log:38 - MySQL: stop
+2026-03-19 11:47:11.519 | INFO     | __main__:log:38 - [WinError 2] The system cannot find the file specified
+2026-03-19 11:47:12.061 | INFO     | __main__:log:38 - MySQL: start
+2026-03-19 11:47:12.063 | INFO     | __main__:log:38 - [WinError 2] The system cannot find the file specified
+2026-03-19 11:47:12.657 | INFO     | __main__:log:38 - MySQL: status
+2026-03-19 11:47:12.660 | INFO     | __main__:log:38 - [WinError 2] The system cannot find the file specified
+2026-03-19 11:47:14.094 | INFO     | __main__:log:38 - AUTOEXECUTE INICIADO
+2026-03-19 11:47:14.095 | INFO     | __main__:log:38 - Passo 1 - PGM
+2026-03-19 11:47:15.648 | INFO     | __main__:log:38 - Passo 2 - MySQL Service
+2026-03-19 11:47:15.649 | INFO     | __main__:log:38 - MySQL: stop
+2026-03-19 11:47:15.652 | INFO     | __main__:log:38 - [WinError 2] The system cannot find the file specified
+2026-03-19 11:47:15.654 | INFO     | __main__:log:38 - MySQL: start
+2026-03-19 11:47:15.657 | INFO     | __main__:log:38 - [WinError 2] The system cannot find the file specified
+2026-03-19 11:47:15.658 | INFO     | __main__:log:38 - MySQL: status
+2026-03-19 11:47:15.662 | INFO     | __main__:log:38 - [WinError 2] The system cannot find the file specified
+2026-03-19 11:47:15.664 | INFO     | __main__:log:38 - Passo 3 - Schemas
+2026-03-19 11:47:15.665 | INFO     | __main__:log:38 - Acessando ai-server
